@@ -1,1 +1,33 @@
-Welcome to the WPBones wiki!
+# Welcome to WP Bones 
+
+<p align="center">
+  <img src="/wpbones/WPBones/wiki/images/wp-bones-logo-little.png" alt="WP Bones Logo" />
+</p>
+
+<p align="center">
+
+  <a href="https://packagist.org/packages/wpbones/wpbones">
+   <img src="https://poser.pugx.org/wpbones/wpbones/license" alt="License" />
+  </a>
+  
+  <a href="https://packagist.org/packages/wpbones/wpbones">
+   <img src="https://poser.pugx.org/wpbones/wpbones/v/stable" alt="Latest Stable Version" />
+  </a>
+
+</p>
+
+WP Bones is a little Framework providing a set of tools and rules to facilitate the WordPress plugin or theme. 
+The aim of Bones is to be able to write a Plugin or Theme such as [Laravel Framework](https://laravel.com/) application. 
+Sadly, WordPress architecture doesn't currently support composer/vendor philosophy yet. 
+This is why, some amazing features of composer/vendor architecture can't apply yet. 
+
+Also, see [Before submit to WordPress repository](before-submit-to-wordpress-repository) section for more coding restrictions information.
+
+The aim of this library is to use both new and standard development tools in a WordPress environment. 
+If you like [Composer](https://getcomposer.org/), [npm](https://www.npmjs.com/), [Laravel](https://laravel.com/) and [Gulp](http://gulpjs.com/), here is the library for you.
+
+
+
+## I love Laravel
+
+If you know [Laravel Framework](https://laravel.com/), you will love WP Bones Framework too. I inspired to Laravel while developing WP Bones. Even if, as you can image, the WordPress environment doesn't support Composer as we wished. So, you will find a lot of things similar to Laravel and some others very different.
