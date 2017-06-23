@@ -16,10 +16,10 @@
 
 </p>
 
-WP Bones is a little Framework providing a set of tools and rules to facilitate the WordPress plugin or theme. 
-The aim of Bones is to be able to write a Plugin or Theme such as [Laravel Framework](https://laravel.com/) application. 
+WP Bones is a little Framework providing a set of tools and rules to facilitate the WordPress plugin. 
+The aim of Bones is to be able to write a Plugin such as [Laravel Framework](https://laravel.com/) application. 
 Sadly, WordPress architecture doesn't currently support composer/vendor philosophy yet. 
-This is why, some amazing features of composer/vendor architecture can't apply yet. 
+This is why some amazing features of composer/vendor architecture can't apply yet. 
 
 Also, see [Before submit to WordPress repository](before-submit-to-wordpress-repository) section for more coding restrictions information.
 
