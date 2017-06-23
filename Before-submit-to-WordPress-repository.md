@@ -16,11 +16,15 @@ $list = [
 
 ```php
 // will be rejected by WordPress.org
-if( empty( MyInstance::method() ) ) { ... }
+if( empty( MyInstance::method() ) ) { 
+  ... 
+}
 
 // correct
 $result = MyInstance::method();
-if( empty( $result ) ) { ... }
+if( empty( $result ) ) { 
+   ... 
+}
 ```
 
 ```php
