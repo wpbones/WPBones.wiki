@@ -1,4 +1,4 @@
-Before submitting your plugin or theme to the WordPress repository directory, you should know some **important** information about code style.
+Before submitting your plugin to the WordPress repository directory, you should know some **important** information about code style.
 
 When you will submit your plugin or theme to the WordPress repository, some line of code could be rejected. This may happen because WordPress repository provides a set of pre-commit hooks. These are performed during the commit process. These hooks will perform a PHP checking, below you'll find a list of possible error in your code:
 
