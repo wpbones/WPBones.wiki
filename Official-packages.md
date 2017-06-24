@@ -28,7 +28,7 @@ $ php bones update
 ```
    
 The bones command will perform a rename of the namespace.
-For more details, have a look at the source code of [morris php](https://github.com/wpbones/morris-php).
+For more details, have a look at the source code of [Morris php](https://github.com/wpbones/morris-php).
 
 There you'll find a list of the official WP Bones packages. Feel free to write your own WP Bones package and send me a request in order to add it.
 
