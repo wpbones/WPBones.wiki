@@ -48,9 +48,11 @@ WordPress Integration
 Official Packages
 * [Official packages](Official-packages)
 * [Actions and Filters JS](https://packagist.org/packages/wpbones/actions-and-filters-js)
-* [morris php](https://packagist.org/packages/wpbones/morris-php)
+* [Geolocalizer](https://packagist.org/packages/wpbones/geolocalizer)
+* [Morris php](https://packagist.org/packages/wpbones/morris-php)
 * [Pure CSS Tabs](https://packagist.org/packages/wpbones/pure-css-tabs)
 * [Pure CSS Switch](https://packagist.org/packages/wpbones/pure-css-switch)
+* [WP Tables](https://packagist.org/packages/wpbones/wptables)
 
 Appendix
 * [Helpers](Helpers)
