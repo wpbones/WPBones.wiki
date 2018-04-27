@@ -13,7 +13,7 @@ In the `config/plugin.php` file, you might have noticed the `providers` key. It 
   |
   */
 
-  'providers' => [ ],
+  'providers' => [ 'YourNamespace\Providers\YourServiceProvider' ],
 ... 
 ```
 
@@ -24,11 +24,11 @@ Let me show you a common service provider.
 ```php
 <?php
 
-namespace YourNmaespace\Providers;
+namespace YourNamespace\Providers;
 
 use YourNamespace\WPBones\Support\ServiceProvider;
 
-class YourNamespace extends ServiceProvider
+class YourServiceProvider extends ServiceProvider
 {
 
   public function register()
@@ -58,3 +58,30 @@ public function plugin_action_links( $links )
   return $links;
 }
 ```
+## Plugin instance pointer
+
+As you know, you can get the plugin instance by using `WPKirk()` global function or `YourNamespace()`. Anyway, in the service provider, you'll able to get the plugin instance by using `$this->plug` property.
+
+```php
+<?php
+
+namespace YourNamespace\Providers;
+
+use YourNamespace\WPBones\Support\ServiceProvider;
+
+class YourServiceProvider extends ServiceProvider
+{
+
+  public function register()
+  {
+    // TODO
+  }
+
+  public function myMethod()
+  {
+     $plugin = $this->plugin;
+  }
+
+}
+
+``` 
