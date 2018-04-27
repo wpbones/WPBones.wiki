@@ -15,7 +15,7 @@ Core Concepts
 * [Menus Routing](menus-routing)
 * [Pages routing](pages-routing)
 * [Options](options)
-* [Loggin](loggin)
+* [Logging](logging)
 
 Views & Templates
 * [Views](views)
