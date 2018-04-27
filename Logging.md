@@ -72,3 +72,34 @@ class MyClass {
 <p align="center">
   <img src="/wpbones/WPBones/wiki/images/logging.png" alt="Logging" />
 </p>
+
+```php
+
+use YourNamespace\WPBones\Foundation\Log\Log;
+
+class MyClass {
+
+  public function myMethod()
+  {
+    Plugin()->log()->debug( 'info', [ 'context' => 'any' ] );
+  }
+}
+
+```
+
+Of course, in the Service Provider you may use:
+
+```php
+
+use YourNamespace\WPBones\Foundation\Log\Log;
+use YourNamespace\WPBones\Support\ServiceProvider;
+
+class MyServiceProvider extends ServiceProvider {
+
+  public function register()
+  {
+    $this->plugin->log()->debug( 'info', [ 'context' => 'any' ] );
+  }
+}
+
+```
