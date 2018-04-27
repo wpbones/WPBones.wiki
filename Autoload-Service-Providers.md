@@ -58,7 +58,7 @@ public function plugin_action_links( $links )
   return $links;
 }
 ```
-## Plugin instance pointer
+### Plugin instance pointer
 
 As you know, you can get the plugin instance by using `WPKirk()` global function or `YourNamespace()`. Anyway, in the service provider, you'll able to get the plugin instance by using `$this->plug` property.
 
