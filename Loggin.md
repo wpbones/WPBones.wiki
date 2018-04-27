@@ -68,3 +68,7 @@ class MyClass {
 }
 
 ```
+
+<p align="center">
+  <img src="/wpbones/WPBones/wiki/images/logging.png" alt="Logging" />
+</p>
