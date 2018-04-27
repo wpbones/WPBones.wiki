@@ -73,8 +73,11 @@ class MyClass {
   <img src="/wpbones/WPBones/wiki/images/logging.png" alt="Logging" />
 </p>
 
-```php
+As you can see, the log row will be rendered with color console. In this way, will be easy to find your logs.
 
+As mentioned, you may use the global plugin instance function to access to log provider.
+
+```php
 use YourNamespace\WPBones\Foundation\Log\Log;
 
 class MyClass {
@@ -90,7 +93,6 @@ class MyClass {
 Of course, in the Service Provider you may use:
 
 ```php
-
 use YourNamespace\WPBones\Foundation\Log\Log;
 use YourNamespace\WPBones\Support\ServiceProvider;
 
