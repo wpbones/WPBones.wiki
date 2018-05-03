@@ -134,6 +134,20 @@ In the `/views/list-items.php` you'll find:
 <?php echo WPKirk()->view( 'dashboard.list-items' ) ?>
 ```
 
+## Content
+
+Of course, you may get the content of a view and use it in several way. For example, to send an email.
+
+```php
+$content = WPKirk()->view( 'dashboard.list-items' )
+                   ->toHTML();
+
+// or
+$content = WPKirk()->view( 'dashboard.list-items' )
+                   ->render( true );
+
+```
+
 ## Ajax
 
 You may wish to return a view or a fragment of a view as a JSON return. In this case, you can use:

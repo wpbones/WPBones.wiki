@@ -23,6 +23,7 @@ Views & Templates
 * [Enqueue Styles and Scripts in Admin area](views#enqueue-styles-and-scripts-in-admin-area)
 * [Enqueue Style and Scripts in Frontend](views#enqueue-style-and-scripts-in-frontend)
 * [Fragment](views#fragment)
+* [Content](views#content)
 * [Ajax](views#ajax)
 * [Options View](options-view)
 * [HTML](html)

@@ -44,7 +44,7 @@ You should see:
    \ / \ /  |         |   | | | |  | |-'  \
     o   o   o         o--o  o-o o  o o-o o-o
 
-Bones Version 0.8.38
+Bones Version 0.9.3
 
 Usage:
 
