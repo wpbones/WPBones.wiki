@@ -54,3 +54,22 @@ class Kernel extends ConsoleKernel
   ];
 }
 ```
+
+## Customize Deploy
+
+You can customize the deploy process by using the action `wpbones_console_deployed`. This is very useful, for example, to delete some folder and write a new file. To do that, you can override the `__construct` method in your command.
+
+```php
+public function __construct()
+{
+    parent::__construct();
+
+    add_action('wpbones_console_deployed',
+        function ($bones, $path) {
+            $bones->deleteDirectory("{$path}/my-folder");
+        }, 10, 2);
+}
+```
+
+
+
