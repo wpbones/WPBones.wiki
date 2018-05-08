@@ -43,7 +43,7 @@ Database
 Bones Console
 * [Bones Console](bones-console)
 * [Writing Commands](Writing-Commands)
-* [Customizing Deploy](Writing-Commands#Customizing-Deploy)
+* [Customizing Deploy](Writing-Commands#customizing-deploy)
 
 WordPress Integration
 * [Actions and Filters](actions-and-filters)
