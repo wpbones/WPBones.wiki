@@ -10,7 +10,7 @@ The generated command will include the default set of properties and methods tha
 
     $ php bones make:console MyCommand
     
-The above command will generate a class at `plugin/Console/Commands/MyCommand.php`.
+The above command will generate a class at `plugin/Console/Commands/MyCommand.php`. It will generate the file `plugin/Console/Kernel.php` if it doesn't exist.
 The signature of command and the command name will be asked in console.
 
 ```php
@@ -47,6 +47,11 @@ The `handle` method will be called when your command is executed. You may place 
 You will also need to add the command class in the `plugin/Console/Commands/Kernel.php` file, in the `$command` property array.
 
 ```php
+<?php
+
+namespace WPKirk\Console;
+
+
 class Kernel extends ConsoleKernel
 {
   protected $commands = [
