@@ -51,6 +51,7 @@ You will also need to add the command class in the `plugin/Console/Commands/Kern
 
 namespace WPKirk\Console;
 
+use WPKirk\WPBones\Foundation\Console\Kernel as ConsoleKernel;
 
 class Kernel extends ConsoleKernel
 {
