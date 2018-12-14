@@ -17,6 +17,17 @@ $ cd wp-content/plugins
 $ git clone -b boilerplate https://github.com/wpbones/WPKirk.git <your plugin folder>
 ```
 
+## ReactJS
+
+You can use a special boilerplate built for [ReactJS](https://reactjs.org/)
+
+```shell
+$ cd wp-content/plugins
+$ git clone -b reactjs https://github.com/wpbones/WPKirk.git <your plugin folder>
+```
+
+For more information see [doc here](https://github.com/wpbones/WPKirk/tree/reactjs)
+
 Obviously, if you would like to see a **complete demo** of WP Bones features, then you can clone the `demo` branch:
 
 ```shell
