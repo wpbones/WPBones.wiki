@@ -45,7 +45,11 @@ From the **WordPress Host** execute:
 $ php bones install "<your plugin name>"
 ```
 
-> NOTE: if you want to use the default name, for example, `WP Kirk`, remember to run `$ composer install` 
+If you don't execute the install, remember to run
+
+```shell
+$ composer install
+``` 
 
 ## 6. Start developing
 
