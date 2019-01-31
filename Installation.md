@@ -88,3 +88,5 @@ Awesome! You are ready to start to develop your first WP Bones plugin.
 > :pushpin:
 >
 > **Note**: Before create your own Git repository, run `$ rm -rf .git` 
+
+Before starting to develop, have a look at [Typical Workflow](Typical-Workflow)
