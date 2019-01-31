@@ -19,6 +19,13 @@ $ cd wp-content/plugins
 $ git clone -b boilerplate https://github.com/wpbones/WPKirk.git <your plugin folder>
 ```
 
+Don't forget
+
+```shell
+$ cd <your plugin folder>
+$ rm -rf .git
+```
+
 ## 4. Check Bones
 
 From **WordPress Host** execute:
@@ -37,6 +44,8 @@ From the **WordPress Host** execute:
 ```shell
 $ php bones install "<your plugin name>"
 ```
+
+> NOTE: if you want to use the default name, for example, `WP Kirk`, remember to run `$ composer install` 
 
 ## 6. Start developing
 
