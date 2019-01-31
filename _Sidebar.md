@@ -37,6 +37,7 @@ Services
 * [Widgets](Widgets)
 * [Autoload Service providers](autoload-service-providers)
   
+
 Database  
 * [Migrations](migrations)
 
@@ -55,6 +56,7 @@ Official Packages
 * [Morris php](https://packagist.org/packages/wpbones/morris-php)
 * [Pure CSS Tabs](https://packagist.org/packages/wpbones/pure-css-tabs)
 * [Pure CSS Switch](https://packagist.org/packages/wpbones/pure-css-switch)
+* [User Agent](https://packagist.org/packages/wpbones/wptables)
 * [WP Tables](https://packagist.org/packages/wpbones/wptables)
 
 Appendix

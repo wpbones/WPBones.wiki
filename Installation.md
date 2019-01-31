@@ -57,7 +57,7 @@ You should see:
    \ / \ /  |         |   | | | |  | |-'  \
     o   o   o         o--o  o-o o  o o-o o-o
 
-Bones Version 0.9.9
+Bones Version 0.9.23
 
 Usage:
 
@@ -69,6 +69,7 @@ Available commands:
  optimize                Run composer dump-autoload with -o option
  rename                  Set or change the plugin name
  require                 Install a WP Bones package
+ tinker                  Interact with your application
  update                  Update the Framework
 migrate
  migrate:create          Create a new Migration
