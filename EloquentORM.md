@@ -80,5 +80,5 @@ public function getTable()
 }
 ```
 
-Since WP Bones use the complete illuminate database package, you can get more information [here](<https://laravel.com/docs/5.8/eloquent>)
+Since WP Bones use the complete illuminate database package, for further documentation on using the various database facilities this library provides, consult the [Laravel framework documentation](https://laravel.com/docs)](<https://laravel.com/docs/5.8/eloquent>)
 
