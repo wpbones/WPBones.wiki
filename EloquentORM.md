@@ -58,8 +58,6 @@ class Product extends Model
 
 ```
 
-> 📌 **Note**: as you will see below, in the above example you will have to set the property `primaryKey` because the products table uses `log_id`  instead of `id`
-
 ### Table names with WordPress prefix
 
 By convention, the "snake case", plural name of the class will be used as the table name unless another name is explicitly specified. So, in this case, the model will assume the `Product` model stores records in the `product` table. You may specify a custom table by changing the `table` property on your model.
