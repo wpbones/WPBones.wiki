@@ -40,7 +40,7 @@ Services
 
 Database  
 * [Migrations](migrations)
-* [Eloquent ORM](eloquentorm)
+* [Eloquent ORM](eloquent-orm)
 
 Bones Console
 * [Bones Console](bones-console)
