@@ -20,7 +20,7 @@ php bones make:model Product
 
 The above command will create a file `Product.php` within `plugin/Http/Controllers` folder:
 
-```
+```php
 <?php
 
 namespace WPKirk\Http\Controllers;
