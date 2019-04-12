@@ -51,6 +51,8 @@ class Products extends Migration {
 }
 ```
 
-Remember that the migrations are started when a plugin is activated. You'll see in the database a table named `wp_products`.
+Remember that the migrations files will be executed when a plugin is activated. You'll see in the database a table named `wp_products`.
 
-The migration files will be executed while a plugin is activated.
+## WordPress prefix
+
+As you know, the real name of the table `products` is `{prefix}_products`. Usually, `{prefix}` is `wp_` for default. Anyway, you don't need to use the WordPress prefix, WP Bones will do that for you.

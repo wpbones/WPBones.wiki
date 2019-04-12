@@ -57,7 +57,7 @@ You should see:
    \ / \ /  |         |   | | | |  | |-'  \
     o   o   o         o--o  o-o o  o o-o o-o
 
-Bones Version 0.9.23
+Bones Version 0.9.30
 
 Usage:
 
@@ -74,14 +74,15 @@ Available commands:
 migrate
  migrate:create          Create a new Migration
 make
- make:ajax               Create a new Ajax Service Provider
- make:controller         Create a new Controller
+ make:ajax               Create a new Ajax service provider class
+ make:controller         Create a new controller class
  make:console            Create a new Bones command
- make:cpt                Create a new Custom Post Type Service Provider
- make:ctt                Create a new Custom Taxonomy Type Service Provider
- make:shortcode          Create a new Shortcode Service Provider
- make:provider           Create a new Service Provider
- make:widget             Create a new Widget Service Provider
+ make:cpt                Create a new Custom Post Type service provider class
+ make:ctt                Create a new Custom Taxonomy Type service provider class
+ make:shortcode          Create a new Shortcode service provider class
+ make:provider           Create a new service provider class
+ make:widget             Create a new Widget service provider class
+ make:model              Create a new database model class
 ```
 
 Awesome! You are ready to start to develop your first WP Bones plugin.
