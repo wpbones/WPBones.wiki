@@ -52,7 +52,7 @@ class Product extends Model
     {
         global $wpdb;
 
-        return $wpdb->prefix . parent::getTable();
+        return $wpdb->prefix . preg_replace('/[[:<:]]' . $wpdb->prefix . '/', '', parent::getTable(), 1);
     }
 }
 
@@ -74,7 +74,7 @@ public function getTable()
 {
     global $wpdb;
 
-    return $wpdb->prefix . parent::getTable();
+    return $wpdb->prefix . preg_replace('/[[:<:]]' . $wpdb->prefix . '/', '', parent::getTable(), 1);
 }
 ```
 
