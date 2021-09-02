@@ -69,10 +69,16 @@ To do this, remember to execute:
 $ npm install
 ```
 
+Or
+
+```shell
+$ yarn
+```
+
 You may install **npm** in the **WordPress Host** or in the **Client Host**. Next, run:
 
 ```shell
-$ gulp watch
+$ gulp default
 ```
 
 In the root folder, you'll find the default `gulp.js` file. WP Bones provides a set of default gulp tasks. 
