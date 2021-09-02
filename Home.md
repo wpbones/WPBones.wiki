@@ -23,7 +23,7 @@ This is why some amazing features of composer/vendor architecture can't apply ye
 
 Also, see [Before submit to WordPress repository](before-submit-to-wordpress-repository) section for more coding restrictions information.
 
-The aim of this library is to use both new and standard development tools in a WordPress environment. 
+The aim of this framework is to use both new and standard development tools in a WordPress environment. 
 If you like [Composer](https://getcomposer.org/), [npm](https://www.npmjs.com/), [Laravel](https://laravel.com/) and [Gulp](http://gulpjs.com/), here is the framework for you.
 
 
