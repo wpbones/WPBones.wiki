@@ -49,7 +49,7 @@ The `wpbones_checked` function is similar to WordPress `checked()` except for ar
 <input type="checkbox" <?php wpbones_checked( [1,2,3], $current ) ?> name="product" />
 ```
 
-#### wpbones_checked
+#### wpbones_selected
 
 The `wpbones_selected` function is similar to WordPress `selected()` except for array support :
 
