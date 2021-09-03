@@ -1,4 +1,4 @@
-The Eloquent ORM included with WP Bones provides a beautiful, simple ActiveRecord implementation for working with your database. Each database table has a corresponding "Model" which is used to interact with that table. Models allow you to query for data in your tables, as well as insert new records into the table.
+You may include the Eloquent ORM to provide a beautiful, simple ActiveRecord implementation for working with your database. Each database table has a corresponding "Model" which is used to interact with that table. Models allow you to query for data in your tables, as well as insert new records into the table.
 
 You'll find a complete demo of the database model in the WP Kirk demo branch:
 
@@ -8,9 +8,21 @@ $ git clone -b demo https://github.com/wpbones/WPKirk.git <your plugin folder>
 
 Here you'll find also a migration example. For more details see [Migrations](migrations)
 
+## Intall Eloquent ORM out of box
+
+You may install Eloquent ORM in your plugin by using
+
+```shell
+composer install illuminate/database
+```
+
+> ⚠️ **WARNING**: we decided to remove the illuminate/database Eloquent ORM package from the WP Banes core because it could provide some issue in the WordPress environment. Remember that the Namespace inside the WordPress plugins architecture should be unique. Anyway, we would like to support the Eloquent ORM features, so we decided to remove that from the core despite you will be able to use that separately
+
 ## Defining Models
 
 To get started, let's create a database model. Models typically live in the `plugin` directory, but you are free to place them anywhere that can be auto-loaded according to your `composer.json` file. All database models extend `Illuminate\Database\Eloquent\Model` class.
+
+> 👀 **NOTE WELL**: as you can see the `Illuminate\Database\Eloquent\Model` is not defined with your plugin Namepace, for example `WPKirk\Illuminate\Database\Eloquent\Model`
 
 The easiest way to create a model instance is using the `make:model` bones command. You can create a model for either existent WordPress tables or your own database table:
 
@@ -78,5 +90,4 @@ public function getTable()
 }
 ```
 
-Since WP Bones use the complete illuminate database package, for further documentation on using the various database facilities this library provides, consult the [Laravel framework documentation](<https://laravel.com/docs/8.x/eloquent>)
-
+Since WP Bones use the complete illuminate database package, for further documentation on using the various database facilities this library provides, consult the [Laravel framework documentation](https://laravel.com/docs/8.x/eloquent)
