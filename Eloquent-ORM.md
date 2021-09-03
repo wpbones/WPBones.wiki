@@ -16,7 +16,7 @@ You may install Eloquent ORM in your plugin by using
 composer install illuminate/database
 ```
 
-> ⚠️ **WARNING**: we decided to remove the illuminate/database Eloquent ORM package from the WP Banes core because it could provide some issue in the WordPress environment. Remember that the Namespace inside the WordPress plugins architecture should be unique. Anyway, we would like to support the Eloquent ORM features, so we decided to remove that from the core despite you will be able to use that separately
+> 🚦 **WARNING**: we decided to remove the illuminate/database Eloquent ORM package from the WP Banes core because it could provide some issue in the WordPress environment. Remember that the Namespace inside the WordPress plugins architecture should be unique. Anyway, we would like to support the Eloquent ORM features, so we decided to remove that from the core despite you will be able to use that separately
 
 ## Defining Models
 
