@@ -1,4 +1,4 @@
-Let's go ahead, change directory and install the WP Bones Framework Library inside plugin:
+Let's go ahead, change directory and install the WP Bones Framework inside plugin:
 
 ```shell
 $ php bones install "<your plugin name>"
@@ -13,13 +13,11 @@ my_wp_plugin_slug     Plugin slug
 my-wp-plugin          Internal id
 ```
 
-
-
 ## Naming Your Plugin again
 
-After installing **your plugin**, you may wish to change the plugin name again. 
+After installing **your plugin**, you may wish to change the plugin name again.
 
-> :pushpin: 
+> :pushpin:
 >
 > **Note**: Remember that a plugin name is bound to PHP namespace. This because WordPress doesn't support namespace in current plugin architecture.
 

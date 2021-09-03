@@ -1,4 +1,4 @@
-Don't forget that we are working using a WordPress plugin. 
+Don't forget that we are working using a WordPress plugin.
 
 ## Request Lifecycle
 
@@ -31,8 +31,6 @@ Of course, you can edit the `index.php` file in order to set your WordPress comm
 > **Note**: All WP Bones plugin will get a global pointer such as `$GLOBALS[ 'WPKirk' ]`.
 
 In the `/bootstrap/plugin.php` you will find the bootstrap of the plugin. Feel free to insert your init and code in this file.
-
-
 
 ## Plugin Structure
 
@@ -67,9 +65,7 @@ The `public` directory contains the front controller and your assets (images, Ja
 
 The `resources` directory contains your views, raw assets (LESS, SASS, CoffeeScript), and localization files.
 
-The `vendor` directory contains (at this moment) the WP Bones Framework Library.
-
-
+The `vendor` directory contains (at this moment) the WP Bones Framework.
 
 ### The root files
 
@@ -83,8 +79,6 @@ Also, you'll find a set of files in the root of plugin:
 - `namespace`
 - `package.json`
 - `readme.txt`
-
-
 
 The `bones` file is the command line PHP script, likewise `artisan` in Laravel environment.
 
@@ -100,8 +94,6 @@ The `package.json` is used by npm. Feel free to add your own packages.
 
 The `readme.txt` is the WordPress readme file to be used when you'll submit your plugin to the WordPress repository.
 
-
-
 ### The plugin directory
 
 However, the most important folder is `/plugin/`. In this folder, you will find the main controllers of your plugin:
@@ -115,8 +107,6 @@ However, the most important folder is `/plugin/`. In this folder, you will find 
     - `Shortcodes/`
     - `activation.php`
     - `deactivation.php`
-
-
 
 ### The config directory
 
@@ -151,13 +141,9 @@ return [
 
 It's very easy to get a custom configuration by using `$pluginInstance->config( 'custom.sample') `.
 
-
-
 ## Plugin instance
 
 The plugin instance is the most important object in WP Bones.
-
-
 
 ### Get plugin information
 
