@@ -1,16 +1,16 @@
 First of all, you should prepare the development environment. I may suggest you the following:
 
-* [Vagrant](https://github.com/gfazioli/VagrantUbuntu)
-* [Valet](https://laravel.com/docs/5.2/valet)
+- [Vagrant](https://github.com/gfazioli/VagrantUbuntu)
+- [Valet](https://laravel.com/docs/5.2/valet)
 
 And proceed with further instructions.
 
-Once the environment is installed, you're ready to start developing your first WP Bones plugin. 
+Once the environment is installed, you're ready to start developing your first WP Bones plugin.
 
 In order to start to develop a WP Bones plugin, you must have a copy of WordPress files. You can download the last WordPress release from [wordpress.org](#http://wordpress.org).
 
 Next, you need to download the **WP Kirk boilerplate plugin** starter kit inside `wp-content/plugins/` folder.
-You can use either git command line or Github for Mac application. 
+You can use either git command line or Github for Mac application.
 
 ```shell
 $ cd wp-content/plugins
@@ -57,7 +57,7 @@ You should see:
    \ / \ /  |         |   | | | |  | |-'  \
     o   o   o         o--o  o-o o  o o-o o-o
 
-Bones Version 0.9.50
+Bones Version 0.11.0
 
 Usage:
 
@@ -89,6 +89,6 @@ Awesome! You are ready to start to develop your first WP Bones plugin.
 
 > :pushpin:
 >
-> **Note**: Before create your own Git repository, run `$ rm -rf .git` 
+> **Note**: Before create your own Git repository, run `$ rm -rf .git`
 
 Before starting to develop, have a look at [Typical Workflow](Typical-Workflow)
