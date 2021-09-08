@@ -84,7 +84,30 @@ $ gulp default
 In the root folder, you'll find the default `gulp.js` file. WP Bones provides a set of default gulp tasks. 
 However, feel free to add your own ones.
 
-## 7. Before submitting
+## 7. Plugin Version
+
+Before creating your plugin deploy version, probably you would update the plugin version. You may use 
+
+```shell
+$ php bones version
+```
+
+You may use a specific version
+
+```shell
+$ php bones version v3
+```
+
+or auto-increment one of major.minor.patch value
+
+```shell
+$ php bones version --patch
+``` 
+
+> [Here](https://semver.org/) you may found more information about [SemVer](https://semver.org/)
+
+
+## 8. Before submitting
 
 When your plugin is ready and you are satisfied with it, you can prepare a deploy version, by using:
 
