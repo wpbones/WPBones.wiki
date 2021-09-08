@@ -57,7 +57,7 @@ You should see:
    \ / \ /  |         |   | | | |  | |-'  \
     o   o   o         o--o  o-o o  o o-o o-o
 
-Bones Version 0.11.3
+Bones Version 0.12.0
 
 Usage:
 
@@ -71,6 +71,7 @@ Available commands:
  require                 Install a WP Bones package
  tinker                  Interact with your application
  update                  Update the Framework
+ version                 Update the Plugin version
 migrate
  migrate:create          Create a new Migration
 make
