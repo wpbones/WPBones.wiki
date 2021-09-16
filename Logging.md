@@ -105,3 +105,20 @@ class MyServiceProvider extends ServiceProvider {
 }
 
 ```
+
+## Helper functions
+
+You may use also the `logger()` function
+
+```php
+logger()->debug('Hello, World');
+logger()->info('Hello, World');
+```
+
+As `logger()` is a common function name, if you get any issues, for instance conflict, you can use `wpbones_logger()` instead. In fact, `logger()` is just an alias of `wpbones_logger()`
+
+```php
+wpbones_logger()->debug('Hello, World');
+wpbones_logger()->info('Hello, World');
+```
+
