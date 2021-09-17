@@ -1,6 +1,49 @@
-> :pushpin: DRAFT DOC
+> :pushpin: **WARNING**
+> DRAFT DOC
 
 From release v0.13+ WPBones provides a simple way to handle the WordPress Rest API.
+
+> :pushpin: **NOTE:**
+> You'll find more info [here](https://developer.wordpress.org/rest-api/extending-the-rest-api/)
+
+## Configuration
+
+First of all, we have added a new `rest-api.php` configuration file to the `config` folder.
+You'll find some useful settng to handle the embeded WordPress Rest API and your custome own endpoints.
+
+```php
+<?php
+
+/*
+|--------------------------------------------------------------------------
+| WordPress REST API configuration
+|--------------------------------------------------------------------------
+|
+| Here is where you can set up the WordPress REST API features.
+|
+*/
+
+return [
+
+    // embeded wp-json-server
+    'wp' => [
+        'debug' => false,
+        'enabled' => true
+    ],
+
+    // your custom rest api
+    'custom' => [
+        'debug' => false,
+        'enabled' => true,
+    ],
+
+    // authentication
+    'auth' => [
+        // embed basic authentication handler
+        'basic' => true
+    ]
+]
+```
 
 ## Create your first API
 
@@ -238,3 +281,62 @@ class WPKirkV1Controller extends RestController
     }
 }
 ```
+
+## Authentication
+
+WPBones will add the Basic Authentication features without use the [official WordPress Plugin](https://github.com/WP-API/Basic-Auth). The Basic Authentication is based on the [WordPress Basic Authentication](https://codex.wordpress.org/HTTP_Authentication#Basic_Authentication) and the [WordPress Basic Authentication Plugin](https://wordpress.org/plugins/basic-authentication/).
+
+Remember that you have to enebale this feature from `rest-api.php` configuration file.
+
+```php
+<?php
+
+/*
+|--------------------------------------------------------------------------
+| WordPress REST API configuration
+|--------------------------------------------------------------------------
+|
+| Here is where you can set up the WordPress REST API features.
+|
+*/
+
+return [
+
+    // authentication
+    'auth' => [
+        // embed basic authentication handler
+        'basic' => true
+    ]
+]
+```
+
+## Options
+
+You may add additional options to the `Route` following the WordPress REST para
+
+```php
+use WPKirk\WPBones\Routing\API\Route;
+
+Route::get('/example', function () {
+    return 'Hello World!';
+}, ['permission_callback' => function () {
+    return false;
+}]);
+```
+
+In the above example you'll receive
+
+    {"code":"rest_forbidden","message":"Sorry, you are not allowed to do that.","data":{"status":401}}
+
+Of course, you may do the same with the `RestController` as well
+
+```php
+use WPKirk\WPBones\Routing\API\Route;
+
+Route::get('/version', '\WPKirk\API\WPKirkV1Controller@version', [
+    'permission_callback' => function () {
+        return false;
+    }]);
+```
+
+    {"code":"rest_forbidden","message":"Sorry, you are not allowed to do that.","data":{"status":401}}
