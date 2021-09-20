@@ -3,7 +3,7 @@
 
 From release v0.13+ WPBones provides a simple way to handle the WordPress Rest API.
 
-> :pushpin: **NOTE:**
+> :pushpin: **NOTE**
 > You'll find more info [here](https://developer.wordpress.org/rest-api/extending-the-rest-api/)
 
 ## Configuration
@@ -27,13 +27,12 @@ return [
 
     // embeded wp-json-server
     'wp' => [
-        'debug' => false,
-        'enabled' => true
+        'require_authentication' => false
     ],
 
     // your custom rest api
     'custom' => [
-        'debug' => false,
+        'path' => '/api',
         'enabled' => true,
     ],
 
@@ -48,6 +47,10 @@ return [
 ## Create your first API
 
 To create your custom API, you have to create a new folder into `/api` in the root of your plugin.
+
+> :pushpin: **NOTE**
+> You may change the name of your folder, but you'll have to change the `path` in the `api.php` configuration file.
+
 The main folder will be the `vendor`. Usually, into the **vendor** folder you'll create the `version` folder as well.
 For example, you may create
 
@@ -340,3 +343,34 @@ Route::get('/version', '\WPKirk\API\WPKirkV1Controller@version', [
 ```
 
     {"code":"rest_forbidden","message":"Sorry, you are not allowed to do that.","data":{"status":401}}
+
+## Disable the WordPress REST API
+
+You should not disable the REST API; doing so will break WordPress Admin functionality that depends on the API being active. However, you may use a filter to require that API consumers be authenticated, which effectively prevents anonymous external access.
+
+Anyway, you can require authentication for all REST API requests by setting the `require_authentication` to `true` in the configuration file.
+
+```php
+<?php
+
+/*
+|--------------------------------------------------------------------------
+| WordPress REST API configuration
+|--------------------------------------------------------------------------
+|
+| Here is where you can set up the WordPress REST API features.
+|
+*/
+
+return [
+
+    // embeded wp-json-server
+    'wp' => [
+        'require_authentication' => true
+    ],
+]
+```
+
+> :pushpin: **NOTE**
+> The above setting will affect all routes.
+> From a browser request, you won't receive the error message if you're logged in.
