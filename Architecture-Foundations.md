@@ -26,12 +26,6 @@ So, the entry point of a plugin is `index.php`.
 
 Of course, you can edit the `index.php` file in order to set your WordPress comment information. The rest of code is handled by WP Bones.
 
-> :pushpin:
->
-> **Note**: All WP Bones plugin will get a global pointer such as `$GLOBALS[ 'WPKirk' ]`.
-
-In the `/bootstrap/plugin.php` you will find the bootstrap of the plugin. Feel free to insert your init and code in this file.
-
 ## Plugin Structure
 
 The default WP Bones plugin structure is intended to provide a great starting point for both large and small plugins. Of course, you are free to organize your application as you like. Similarly Laravel, WP Bones imposes almost no restrictions where any given class is located - as long as Composer can autoload the class.
@@ -144,6 +138,18 @@ It's very easy to get a custom configuration by using `$pluginInstance->config( 
 ## Plugin instance
 
 The plugin instance is the most important object in WP Bones.
+You will be able to get the plugin instance by using either `WPKirk()` function or the global static class `WPKirk`.
+
+```php
+// plugin instance by global unique function
+echo WPKirk()->Author;
+
+// plugin instance by global static class
+echo WPKirk::$plugin->Author;
+
+```
+
+Of course, if your plugin is named `MyPlugin` you will use `MyPlugin()` to get the instance. Same for the static class `echo WPKirk::$plugin->Author;`
 
 ### Get plugin information
 
