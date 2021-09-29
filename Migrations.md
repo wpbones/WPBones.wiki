@@ -1,7 +1,7 @@
 WP Bones provides a simple implementation of the migration. Of course, this implementation is a little bit different than Laravel migration. First of all, you can use `php bones migrate:create` in order to create a migration file:
 
 ```shell
-$ php bones migrate:create MyTable
+php bones migrate:create MyTable
 ```
 
 You'll see a new file in `/database/migrations/` folder, looking like to `/database/migrations/2016_01_28_131206_create_mytable_table.php`. This file contains your class migration:
@@ -20,10 +20,10 @@ class MyTable extends Migration
 }
 ```
 
-For example, if you want a *Products* table, please use:
+For example, if you want a _Products_ table, please use:
 
 ```
-$ php bones migrate:create Products
+php bones migrate:create Products
 ```
 
 Edit the migration file like this:

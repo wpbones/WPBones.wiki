@@ -1,7 +1,7 @@
 Let's rename the plugin name and the namespace:
 
 ```shell
-$ php bones rename '<your plugin name>' '<your namespace>'
+php bones rename '<your plugin name>' '<your namespace>'
 ```
 
 If you leave blank `<your plugin name>`, a command line prompt will be displayed and you will be asked to enter a new Plugin name. Bones command will use this information to perform some changes into the code. Also, **bones** command will use it as namespace as well as slug. For example, if you enter `My WP Plugin`, bones command will create:
@@ -25,7 +25,7 @@ After installing **your plugin**, you may wish to change the plugin name again.
 You can do this, by using the `rename` command in bones command line:
 
 ```shell
-$ php bones rename 'WP My Awesome Plugin'
+php bones rename 'WP My Awesome Plugin'
 ```
 
 In this case, you will get:
@@ -43,13 +43,13 @@ wp-my-awesome_plugin          Internal id used for css, js and less files
 You may also reset the plugin name and the namespace to the orginal version.
 
 ```shell
-$ php bones rename --reset
+php bones rename --reset
 ```
 
 In addition to that, you may also update the namespace after a composer update.
 
 ```shell
-$ php bones rename --update
+php bones rename --update
 ```
 
 > NOTE: Probably, you won't need to that as the update flow is already in the composer file

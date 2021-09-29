@@ -13,8 +13,8 @@ Next, you need to download the **WP Kirk boilerplate plugin** starter kit inside
 You can use either git command line or Github for Mac application.
 
 ```shell
-$ cd wp-content/plugins
-$ git clone -b boilerplate https://github.com/wpbones/WPKirk.git <your plugin folder>
+cd wp-content/plugins
+git clone -b boilerplate https://github.com/wpbones/WPKirk.git <your plugin folder>
 ```
 
 ### ReactJS
@@ -22,8 +22,8 @@ $ git clone -b boilerplate https://github.com/wpbones/WPKirk.git <your plugin fo
 You can use a special boilerplate built for [ReactJS](https://reactjs.org/)
 
 ```shell
-$ cd wp-content/plugins
-$ git clone -b reactjs https://github.com/wpbones/WPKirk.git <your plugin folder>
+cd wp-content/plugins
+git clone -b reactjs https://github.com/wpbones/WPKirk.git <your plugin folder>
 ```
 
 For more information see [doc here](https://github.com/wpbones/WPKirk/tree/reactjs)
@@ -33,19 +33,19 @@ For more information see [doc here](https://github.com/wpbones/WPKirk/tree/react
 Obviously, if you would like to see a **complete demo** of WP Bones features, then you can clone the `demo` branch:
 
 ```shell
-$ git clone -b demo https://github.com/wpbones/WPKirk.git <your plugin folder>
+git clone -b demo https://github.com/wpbones/WPKirk.git <your plugin folder>
 ```
 
 Also, you can download the master version:
 
 ```shell
-$ git clone -b master https://github.com/wpbones/WPKirk.git <your plugin folder>
+git clone -b master https://github.com/wpbones/WPKirk.git <your plugin folder>
 ```
 
 Next, from inside your plugin folder try to run:
 
 ```shell
-$ php bones
+php bones
 ```
 
 You should see:
@@ -92,7 +92,7 @@ Awesome! You are ready to start to develop your first WP Bones plugin.
 
 > :pushpin:
 >
-> **Note**: Before create your own Git repository, run `$ rm -rf .git`
+> **Note**: Before create your own Git repository, run `rm -rf .git`
 
 Before starting to develop, have a look at [Typical Workflow](Typical-Workflow)
 
@@ -101,7 +101,7 @@ Before starting to develop, have a look at [Typical Workflow](Typical-Workflow)
 Let's go ahead, change directory (move in the branch folder above) and install the WP Bones Framework inside plugin:
 
 ```shell
-$ php bones install
+php bones install
 ```
 
 Now your plugin is ready. Of course, you would like to change the name and the namespace.

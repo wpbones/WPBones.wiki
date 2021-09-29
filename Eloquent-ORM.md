@@ -3,7 +3,7 @@ You may include the Eloquent ORM to provide a beautiful, simple ActiveRecord imp
 You'll find a complete demo of the database model in the WP Kirk demo branch:
 
 ```shell
-$ git clone -b demo https://github.com/wpbones/WPKirk.git <your plugin folder>
+git clone -b demo https://github.com/wpbones/WPKirk.git <your plugin folder>
 ```
 
 Here you'll find also a migration example. For more details see [Migrations](migrations)

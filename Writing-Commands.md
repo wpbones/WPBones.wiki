@@ -1,15 +1,15 @@
-In addition to the commands provided within Bones, you may also build your own custom commands. 
+In addition to the commands provided within Bones, you may also build your own custom commands.
 Commands are typically stored in the `plugin/Console/Commands` directory; however, you are free to choose your own storage location as long as your commands can be loaded by Composer.
 
 ## Generating Commands
 
-To create a new command, use the `make:console` Bones command. 
+To create a new command, use the `make:console` Bones command.
 This command will create a new command class in the `plugin/Console/Commands` directory.
-Don't worry if this directory does not exist in your plugin, since it will be created the very first time when running the `make:command` Bones command. 
+Don't worry if this directory does not exist in your plugin, since it will be created the very first time when running the `make:command` Bones command.
 The generated command will include the default set of properties and methods that are present on all commands:
 
-    $ php bones make:console MyCommand
-    
+    php bones make:console MyCommand
+
 The above command will generate a class at `plugin/Console/Commands/MyCommand.php`. It will generate the file `plugin/Console/Kernel.php` if it doesn't exist.
 The signature of command and the command name will be asked in console.
 
@@ -42,7 +42,7 @@ class MyCommand extends Command
 
 Once your command is generated, you should fill out the signature and description properties of the class, which will be used when displaying your command on the list screen.
 
-The `handle` method will be called when your command is executed. You may place any command logic in this method. 
+The `handle` method will be called when your command is executed. You may place any command logic in this method.
 
 You will also need to add the command class in the `plugin/Console/Commands/Kernel.php` file, in the `$command` property array.
 
@@ -76,6 +76,3 @@ public function __construct()
         }, 10, 2);
 }
 ```
-
-
-

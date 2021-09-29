@@ -15,15 +15,15 @@ You can install [npm](https://www.npmjs.com/) on either **WordPress Host** or **
 You can clone the WP Kirk boilerplate on both **WordPress Host** and **Client Host** environment.
 
 ```shell
-$ cd wp-content/plugins
-$ git clone -b boilerplate https://github.com/wpbones/WPKirk.git <your plugin folder>
+cd wp-content/plugins
+git clone -b boilerplate https://github.com/wpbones/WPKirk.git <your plugin folder>
 ```
 
 Don't forget
 
 ```shell
-$ cd <your plugin folder>
-$ rm -rf .git
+cd <your plugin folder>
+rm -rf .git
 ```
 
 ## 4. Check Bones
@@ -31,90 +31,88 @@ $ rm -rf .git
 From **WordPress Host** execute:
 
 ```shell
-$ php bones
+php bones
 ```
 
 You **must** use `php bones` from **WordPress Host**, because it needs to load WordPress environment.
-
 
 ## 5. Naming your plugin
 
 From the **WordPress Host** execute:
 
 ```shell
-$ php bones install "<your plugin name>"
+php bones install "<your plugin name>"
 ```
 
 If you don't execute the install, remember to run
 
 ```shell
-$ composer install
-``` 
+composer install
+```
 
 ## 6. Start developing
 
 Well, now you can go to WordPress backend admin area and activate your plugin and start developing.
 Also, review the `readme.txt` file and the `index.php` in order to complete the plugin information.
 
-Remember to review the [WordPress guide lines](before-submit-to-wordpress-repository) and check periodically any WP Bones update, by using: 
+Remember to review the [WordPress guide lines](before-submit-to-wordpress-repository) and check periodically any WP Bones update, by using:
 
 ```shell
-$ php bones update
+php bones update
 ```
 
-Of course, you can start `gulp` in order to compile **less** and **Javascript** files. 
+Of course, you can start `gulp` in order to compile **less** and **Javascript** files.
 To do this, remember to execute:
 
 ```shell
-$ npm install
+npm install
 ```
 
 Or
 
 ```shell
-$ yarn
+yarn
 ```
 
 You may install **npm** in the **WordPress Host** or in the **Client Host**. Next, run:
 
 ```shell
-$ gulp default
+gulp default
 ```
 
-In the root folder, you'll find the default `gulp.js` file. WP Bones provides a set of default gulp tasks. 
+In the root folder, you'll find the default `gulp.js` file. WP Bones provides a set of default gulp tasks.
 However, feel free to add your own ones.
 
 ## 7. Plugin Version
 
-Before creating your plugin deploy version, probably you would update the plugin version. You may use 
+Before creating your plugin deploy version, probably you would update the plugin version. You may use
 
 ```shell
-$ php bones version
+php bones version
 ```
 
 You may use a specific version
 
 ```shell
-$ php bones version v3
+php bones version v3
 ```
 
 or auto-increment one of major.minor.patch value
 
 ```shell
-$ php bones version --patch
-``` 
+php bones version --patch
+```
 
 > [Here](https://semver.org/) you may found more information about [SemVer](https://semver.org/)
-
 
 ## 8. Before submitting
 
 When your plugin is ready and you are satisfied with it, you can prepare a deploy version, by using:
 
 ```shell
-$ php bones deploy ../deploy-version
+php bones deploy ../deploy-version
 ```
 
 ## 8. Submit to WordPress repository
 
-You can copy the `deploy-version` content in the WordPress **trunk** subversion folder. Add and commit your files. 
+You can copy the `deploy-version` content in the WordPress **trunk** subversion folder. Add and commit your files.
