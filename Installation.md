@@ -98,8 +98,10 @@ Before starting to develop, have a look at [Typical Workflow](Typical-Workflow)
 
 ## Next Steps
 
-Now you can run the `composer install` by using the `php bones` command.
+Let's go ahead, change directory (move in the branch folder above) and install the WP Bones Framework inside plugin:
 
 ```shell
 $ php bones install
 ```
+
+Now your plugin is ready. Of course, you would like to change the name and the namespace.
