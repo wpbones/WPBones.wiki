@@ -4,7 +4,7 @@ Bones is also the name of the command-line interface included with **WP Kirk boi
 
 Then, you can change the plugin namespace from `WPKirk` to `MyFirstWPBonesPlugin`, for example:
 
-    $ php bones namespace MyFirstWPBonesPlugin
+    $ php bones rename 'My First WP Bones Plugin' MyFirstWPBonesPlugin
 
 Awesome! You are quite ready to start to develop.
 
@@ -35,5 +35,5 @@ The Bones command console provides a set of commands to create some base classes
 You can install third-party packages by using:
 
     $ php bones require <PackageName>
-   
-I advise you use this command instead of `composer require` because by doing so, an automatic renaming will be done.  
+
+I advise you use this command instead of `composer require` because by doing so, an automatic renaming will be done.

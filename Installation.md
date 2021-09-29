@@ -57,17 +57,19 @@ You should see:
    \ / \ /  |         |   | | | |  | |-'  \
     o   o   o         o--o  o-o o  o o-o o-o
 
-Bones Version 0.12.0
+Bones Version 1.0.0
+
+Current plugin name and namespace:
+ 'WP Kirk', 'WPKirk'
 
 Usage:
-
  command [options] [arguments]
 
 Available commands:
  deploy                  Create a deploy version
  install                 Install a new WP Bones plugin
  optimize                Run composer dump-autoload with -o option
- rename                  Set or change the plugin name
+ rename                  Rename the plugin name and the namespace
  require                 Install a WP Bones package
  tinker                  Interact with your application
  update                  Update the Framework
@@ -93,3 +95,11 @@ Awesome! You are ready to start to develop your first WP Bones plugin.
 > **Note**: Before create your own Git repository, run `$ rm -rf .git`
 
 Before starting to develop, have a look at [Typical Workflow](Typical-Workflow)
+
+## Next Steps
+
+Now you can run the `composer install` by using the `php bones` command.
+
+```shell
+$ php bones install
+```
