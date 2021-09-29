@@ -41,13 +41,13 @@ You **must** use `php bones` from **WordPress Host**, because it needs to load W
 From the **WordPress Host** execute:
 
 ```shell
-php bones install "<your plugin name>"
+php bones install
 ```
 
-If you don't execute the install, remember to run
+Next, set the plugin name and the plugin namespace.
 
 ```shell
-composer install
+php bones rename <your-plugin-name> <your-plugin-namespace>
 ```
 
 ## 6. Start developing
