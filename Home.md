@@ -1,4 +1,4 @@
-# Welcome to WP Bones 
+# Welcome to WP Bones
 
 <p align="center">
   <img src="/wpbones/WPBones/wiki/images/wp-bones-logo-little.png" alt="WP Bones Logo" />
@@ -7,26 +7,32 @@
 <p align="center">
 
   <a href="https://packagist.org/packages/wpbones/wpbones">
+   <img src="https://poser.pugx.org/wpbones/wpbones/v/stable" alt="Latest Stable Version" />
+  </a>
+  
+  <a href="https://packagist.org/packages/wpbones/wpbones">
+   <img src="https://poser.pugx.org/wpbones/wpbones/downloads" alt="Total Downloads" />
+  </a>
+
+  <a href="https://packagist.org/packages/wpbones/wpbones">
    <img src="https://poser.pugx.org/wpbones/wpbones/license" alt="License" />
   </a>
   
   <a href="https://packagist.org/packages/wpbones/wpbones">
-   <img src="https://poser.pugx.org/wpbones/wpbones/v/stable" alt="Latest Stable Version" />
+   <img src="https://poser.pugx.org/wpbones/wpbones/d/monthly" alt="Monthly Downloads" />
   </a>
 
 </p>
 
-WP Bones is a little Framework providing a set of tools and rules to facilitate the WordPress plugin. 
-The aim of Bones is to be able to write a Plugin such as [Laravel Framework](https://laravel.com/) application. 
-Sadly, WordPress architecture doesn't currently support composer/vendor philosophy yet. 
-This is why some amazing features of composer/vendor architecture can't apply yet. 
+WP Bones is a little Framework providing a set of tools and rules to facilitate the WordPress plugin.
+The aim of Bones is to be able to write a Plugin such as [Laravel Framework](https://laravel.com/) application.
+Sadly, WordPress architecture doesn't currently support composer/vendor philosophy yet.
+This is why some amazing features of composer/vendor architecture can't apply yet.
 
 Also, see [Before submit to WordPress repository](before-submit-to-wordpress-repository) section for more coding restrictions information.
 
-The aim of this framework is to use both new and standard development tools in a WordPress environment. 
+The aim of this framework is to use both new and standard development tools in a WordPress environment.
 If you like [Composer](https://getcomposer.org/), [npm](https://www.npmjs.com/), [Laravel](https://laravel.com/) and [Gulp](http://gulpjs.com/), here is the framework for you.
-
-
 
 ## I love Laravel
 
