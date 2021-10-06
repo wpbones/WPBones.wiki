@@ -35,3 +35,36 @@ class CountriesTableSeeder extends Seeder {
   }
 }
 ```
+
+Currently, the seeder is executed when the plugin is activated. If you want to execute the seeder just one time, you can set the `runOnce` property to `true`.
+
+```php
+<?php
+
+// remember that your namespace will be different
+use WPKirk\WPBones\Database\Seeder;
+
+// feel free to use any class name for your seeders
+class CountriesTableSeeder extends Seeder {
+
+  // the table name withouth the wordpress prefix
+  protected $tablename = 'countries';
+
+  // Run the database seeds just once
+  protected $runOnce = true;
+
+  // the seeder run method is called automatically
+  // here you can do everything you need to do
+  public function run()
+  {
+      // since the seeder is executed only one time, we can remove the truncate method
+      //$this->truncate();
+
+      // and then we are going to insert some data
+      $this->insert(
+      "(id, zone, country, isocode, currency, symbol, symbol_html, code, tax, continent, status)
+      VALUES
+      	(1,'','Mauritania','MR','Mauritanian Ouguiya','','','MRO',0.00,'africa','publish')");
+  }
+}
+```

@@ -46,6 +46,7 @@ Services
 Database
 
 - [Migrations](migrations)
+- [Seeding](seeding)
 - [Eloquent ORM](eloquent-orm)
 
 Bones Console
