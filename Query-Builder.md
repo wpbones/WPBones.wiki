@@ -1,4 +1,4 @@
-WP Bones's database query builder provides a convenient, fluent interface to creating and running database queries. It can be used to perform most database operations in your application and works perfectly with all of Laravel's supported database systems.
+WP Bones's database query builder provides a convenient, fluent interface to creating and running database queries. It can be used to perform most database operations in your WordPress instance.
 
 ## Retrieving All Rows From A Table
 
@@ -147,4 +147,14 @@ $users = DB::table('users')
                     ->where('user_status', '>', 0)
                     ->orWhere('user_login', 'root')
                     ->get();
+```
+
+## Additional Where Clauses
+
+The `whereBetween` method verifies that a column's value is between two values:
+
+```php
+$users = DB::table('users')
+           ->whereBetween('user_status', [1, 100])
+           ->get();
 ```
