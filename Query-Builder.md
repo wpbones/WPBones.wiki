@@ -112,3 +112,39 @@ For convenience, if you want to verify that a column is `=` to a given value, yo
 ```php
 $users = DB::table('users')->where('user_login', 'admin')->get();
 ```
+
+As previously mentioned, you may use any operator that is supported by your database system:
+
+```php
+$users = DB::table('users')
+                ->where('user_status', '>=', 100)
+                ->get();
+
+$users = DB::table('users')
+                ->where('user_status', '<>', 100)
+                ->get();
+
+$users = DB::table('users')
+                ->where('display_name', 'like', 'T%')
+                ->get();
+```
+
+You may also pass an array of conditions to the `where` function. Each element of the array should be an array containing the three arguments typically passed to the `where` method:
+
+```php
+$users = DB::table('users')->where([
+    ['user_status', '=', '0'],
+    ['display_name', 'like', 'r%'],
+])->get();
+```
+
+## Or Where Clauses
+
+When chaining together calls to the query builder's `where` method, the "where" clauses will be joined together using the `and` operator. However, you may use the `orWhere` method to join a clause to the query using the or operator. The `orWhere` method accepts the same arguments as the `where` method:
+
+```php
+$users = DB::table('users')
+                    ->where('user_status', '>', 0)
+                    ->orWhere('user_login', 'root')
+                    ->get();
+```
