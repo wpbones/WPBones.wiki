@@ -80,8 +80,6 @@ $users = DB::table('users')->count();
 
 # Select Statements
 
-
-
 ## Specifying A Select Clause
 
 You may not always want to select all columns from a database table. Using the `select` method, you can specify a custom "select" clause for the query:
@@ -92,4 +90,25 @@ use Illuminate\Support\Facades\DB;
 $users = DB::table('users')
             ->select('user_login', 'user_email as email')
             ->get();
+```
+
+# Basic Where Clauses
+
+## Where Clauses
+
+You may use the query builder's `where` method to add "where" clauses to the query. The most basic call to the `where` method requires three arguments. The first argument is the name of the column. The second argument is an operator, which can be any of the database's supported operators. The third argument is the value to compare against the column's value.
+
+For example, the following query retrieves users where the value of the `user_login` column is equal to `admin` and the value of the `user_status` column is greater than `0`:
+
+```php
+$users = DB::table('users')
+                ->where('user_login', '=', 'admin')
+                ->where('user_status', '>', 0)
+                ->get();
+```
+
+For convenience, if you want to verify that a column is `=` to a given value, you may pass the value as the second argument to the `where` method. WP Bones will assume you would like to use the `=` operator:
+
+```php
+$users = DB::table('users')->where('user_login', 'admin')->get();
 ```
