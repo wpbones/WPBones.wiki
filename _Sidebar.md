@@ -57,7 +57,7 @@ Database
 - [Migrations](migrations)
 - [Seeding](seeding)
 - [Model](model)
-- [Eloquent ORM](eloquent-orm)
+- [Illuminate Eloquent ORM](eloquent-orm)
 
 Bones Console
 

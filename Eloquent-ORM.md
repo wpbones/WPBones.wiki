@@ -1,4 +1,8 @@
-Instead of using the [WP Bones light version of Query Builder](query-builder) you may include the original Eloquent ORM to provide a beautiful, simple ActiveRecord implementation for working with your database. Each database table has a corresponding "Model" which is used to interact with that table. Models allow you to query for data in your tables, as well as insert new records into the table.
+Instead of using the [WP Bones light version of Query Builder](query-builder) you may include the original Illuminate Eloquent ORM.
+
+> 🚦 **WARNING**: installing third party packages is not recommended in the WordPress environment. You have to be sure that your plugin will be the only one using the package. Otherwise, you may get unexpected results.
+
+It provides a beautiful, simple ActiveRecord implementation for working with your database. Each database table has a corresponding "Model" which is used to interact with that table. Models allow you to query for data in your tables, as well as insert new records into the table.
 
 You'll find a complete demo of the database model in the WP Kirk demo branch:
 
@@ -8,7 +12,7 @@ git clone -b demo https://github.com/wpbones/WPKirk.git <your plugin folder>
 
 Here you'll find also a migration example. For more details see [Migrations](migrations)
 
-## Intall Eloquent ORM out of box
+## Install Eloquent ORM out of box
 
 You may install Eloquent ORM in your plugin by using
 
