@@ -46,6 +46,7 @@ Services
 Database
 
 - [Query Builder](query-builder)
+  - [Select Statements](query-builder#select-statements)
 - [Migrations](migrations)
 - [Seeding](seeding)
 - [Eloquent ORM](eloquent-orm)
