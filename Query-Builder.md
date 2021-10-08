@@ -80,7 +80,7 @@ $users = DB::table('users')->count();
 
 # Select Statements
 
----
+--
 
 ## Specifying A Select Clause
 
