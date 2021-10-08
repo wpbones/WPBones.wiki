@@ -80,6 +80,7 @@ $users = DB::table('users')->count();
 
 # Select Statements
 
+
 ## Specifying A Select Clause
 
 You may not always want to select all columns from a database table. Using the `select` method, you can specify a custom "select" clause for the query:
