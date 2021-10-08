@@ -14,14 +14,12 @@ use WPKirk\WPBones\Database\DB;
 class UserController extends Controller
 {
     /**
-     * Show a list of all of the application's users.
+     * Get the list of all WordPress users.
      *
      */
     public function index()
     {
         $users = DB::table('users')->get();
-
-        return view('user.index', ['users' => $users]);
     }
 }
 ```
@@ -151,10 +149,32 @@ $users = DB::table('users')
 
 ## Additional Where Clauses
 
+### whereBetween / orWhereBetween
+
 The `whereBetween` method verifies that a column's value is between two values:
 
 ```php
 $users = DB::table('users')
            ->whereBetween('user_status', [1, 100])
            ->get();
+```
+
+### whereNotBetween / orWhereNotBetween
+
+The `whereNotBetween` method verifies that a column's value lies outside of two values:
+
+```php
+$users = DB::table('users')
+           ->whereNotBetween('id', [1, 100])
+           ->get();
+```
+
+### whereIn / whereNotIn / orWhereIn / orWhereNotIn
+
+The `whereIn` method verifies that a given column's value is contained within the given array:
+
+```php
+$users = DB::table('users')
+                    ->whereIn('id', [1, 2, 3])
+                    ->get();
 ```
