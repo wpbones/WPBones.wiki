@@ -47,6 +47,13 @@ Database
 
 - [Query Builder](query-builder)
   - [Select Statements](query-builder#select-statements)
+  - [Basic Where Clauses](query-builder#basic-where-clauses)
+  - [Ordering](query-builder#ordering)
+  - [Limit & Offset](query-builder#limit-offset)
+  - [Insert Statements](query-builder#insert-statements)
+  - [Update Statements](query-builder#update-statements)
+  - [Delete Statements](query-builder#delete-statements)
+  - [Debugging](query-builder#debugging)
 - [Migrations](migrations)
 - [Seeding](seeding)
 - [Eloquent ORM](eloquent-orm)
