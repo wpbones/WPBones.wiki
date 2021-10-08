@@ -67,3 +67,27 @@ foreach ($names as $name) {
     echo $name;
 }
 ```
+
+## Aggregates
+
+The query builder also provides a variety of methods for retrieving aggregate values like `count` (max, min, avg, and sum in progress yet). You may call any of these methods after constructing your query:
+
+```php
+use WPKirk\WPBones\Database\DB;
+
+$users = DB::table('users')->count();
+```
+
+# Select Statements
+
+## Specifying A Select Clause
+
+You may not always want to select all columns from a database table. Using the `select` method, you can specify a custom "select" clause for the query:
+
+```php
+use Illuminate\Support\Facades\DB;
+
+$users = DB::table('users')
+            ->select('user_login', 'user_email as email')
+            ->get();
+```
