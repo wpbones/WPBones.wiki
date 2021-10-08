@@ -178,3 +178,108 @@ $users = DB::table('users')
                     ->whereIn('id', [1, 2, 3])
                     ->get();
 ```
+
+# Ordering, Grouping, Limit & Offset
+
+## Ordering
+
+## The `orderBy` Method
+
+The `orderBy` method allows you to sort the results of the query by a given column. The first argument accepted by the `orderBy` method should be the column you wish to sort by, while the second argument determines the direction of the sort and may be either asc or desc:
+
+```php
+$users = DB::table('users')
+                ->orderBy('display_name', 'desc')
+                ->get();
+```
+
+To sort by multiple columns, you may simply invoke `orderBy` as many times as necessary:
+
+```php
+$users = DB::table('users')
+                ->orderBy('display_name', 'desc')
+                ->orderBy('user_email', 'asc')
+                ->get();
+```
+
+# Limit & Offset
+
+You may use the `limit` and `offset` methods to limit the number of results returned from the query or to skip a given number of results in the query:
+
+```php
+$users = DB::table('users')
+                ->offset(10)
+                ->limit(5)
+                ->get();
+```
+
+# Insert Statements
+
+The query builder also provides an `insert` method that may be used to insert records into the database table. The `insert` method accepts an array of column names and values:
+
+```php
+DB::table('users')->insert([
+    'user_email' => 'kayla@example.com',
+    'user_login' => 'kayla',
+]);
+```
+
+You may insert several records at once by passing an array of arrays. Each array represents a record that should be inserted into the table:
+
+```php
+DB::table('users')->insert([
+    ['user_email' => 'picard@example.com', 'user_login' => 'picard'],
+    ['user_email' => 'janeway@example.com', 'user_login' => 'janeway'],
+]);
+```
+
+# Update Statements
+
+In addition to inserting records into the database, the query builder can also update existing records using the `update` method. The `update` method, like the insert method, accepts an array of column and value pairs indicating the columns to be updated. You may constrain the `update` query using `where` clauses:
+
+```php
+$affected = DB::table('users')
+              ->where('id', 1)
+              ->update(['user_email' => 'janeway@example.com']);
+```
+
+# Delete Statements
+
+The query builder's `delete` method may be used to delete records from the table. You may constrain `delete` statements by adding "where" clauses before calling the `delete` method:
+
+```php
+DB::table('users')->delete();
+
+DB::table('users')->where('id', '>', 100)->delete();
+```
+
+If you wish to truncate an entire table, which will remove all records from the table and reset the auto-incrementing ID to zero, you may use the `truncate` method:
+
+```php
+DB::table('users')->truncate();
+```
+
+# Debugging
+
+You may use the `dump` methods while building a query to dump the current query bindings and SQL. The `dump` method will display the records returned by the query in a JSON pretty-printed format:
+
+```php
+echo DB::table('users')->get()->dump();
+```
+
+```json
+[
+	{
+		"ID": "1",
+		"user_login": "root",
+		"user_pass": "$P$BcsZ.SCXT1ItPV5vE.sRTwBpqx.vHs0",
+		"user_nicename": "root",
+		"user_email": "giovambattista.fazioli@gmail.com",
+		"user_url": "",
+		"user_registered": "2019-05-22 09:50:02",
+		"user_activation_key": "",
+		"user_status": "0",
+		"display_name": "root"
+	}
+]
+```
