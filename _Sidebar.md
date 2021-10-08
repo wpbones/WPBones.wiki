@@ -56,6 +56,7 @@ Database
   - [Debugging](query-builder#debugging)
 - [Migrations](migrations)
 - [Seeding](seeding)
+- [Model](model)
 - [Eloquent ORM](eloquent-orm)
 
 Bones Console

@@ -1,5 +1,7 @@
 WP Bones's database query builder provides a convenient, fluent interface to creating and running database queries. It can be used to perform most database operations in your WordPress instance.
 
+> This embed version of Query Builder is a light version of the original. It does not include the advanced features of the original.
+
 ## Retrieving All Rows From A Table
 
 You may use the `table` method provided by the `DB` class to begin a query. The `table` method returns a fluent query builder instance for the given table, allowing you to chain more constraints onto the query and then finally retrieve the results of the query using the `get` method:
@@ -179,7 +181,7 @@ $users = DB::table('users')
                     ->get();
 ```
 
-# Ordering, Grouping, Limit & Offset
+# Ordering, Limit & Offset
 
 ## Ordering
 

@@ -1,4 +1,4 @@
-You may include the Eloquent ORM to provide a beautiful, simple ActiveRecord implementation for working with your database. Each database table has a corresponding "Model" which is used to interact with that table. Models allow you to query for data in your tables, as well as insert new records into the table.
+Instead of using the [WP Bones light version of Query Builder](query-builder) you may include the original Eloquent ORM to provide a beautiful, simple ActiveRecord implementation for working with your database. Each database table has a corresponding "Model" which is used to interact with that table. Models allow you to query for data in your tables, as well as insert new records into the table.
 
 You'll find a complete demo of the database model in the WP Kirk demo branch:
 
