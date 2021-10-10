@@ -43,6 +43,8 @@ foreach ($users as $user) {
 If you just need to retrieve a single row from a database table, you may use the `DB` class's `first` method. This method will return a single `stdClass` object:
 
 ```php
+use WPKirk\WPBones\Database\DB;
+
 $user = DB::table('users')->where('user_login', 'admin')->first();
 
 return $user->email;
@@ -51,6 +53,8 @@ return $user->email;
 To retrieve a single row by its `id` column value, use the `find` method:
 
 ```php
+use WPKirk\WPBones\Database\DB;
+
 $user = DB::table('users')->find(3);
 ```
 
@@ -85,7 +89,7 @@ $users = DB::table('users')->count();
 You may not always want to select all columns from a database table. Using the `select` method, you can specify a custom "select" clause for the query:
 
 ```php
-use Illuminate\Support\Facades\DB;
+use WPKirk\WPBones\Database\DB;
 
 $users = DB::table('users')
             ->select('user_login', 'user_email as email')
@@ -243,6 +247,14 @@ In addition to inserting records into the database, the query builder can also u
 $affected = DB::table('users')
               ->where('id', 1)
               ->update(['user_email' => 'janeway@example.com']);
+```
+
+You may also use:
+
+```php
+$user = DB::table('users')->find(1);
+$user->user_email = 'janeway@example.com';
+$user->save();
 ```
 
 # Delete Statements
