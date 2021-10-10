@@ -11,7 +11,7 @@ You can add your *Custom Post Type (CPT)* by editing the `/config/plugin.php` fi
   |
   */
 
-  'custom_post_types' => [ '\WPKirk\plugin\CustomPostTypes\MyCustomPostType' ],
+  'custom_post_types' => [ '\WPKirk\CustomPostTypes\MyCustomPostType' ],
 ...
 ```
 
@@ -26,7 +26,7 @@ Let's see a typical class
 ```php
 <?php
 
-namespace WPKirk\plugin\CustomPostTypes;
+namespace WPKirk\CustomPostTypes;
 
 use WPKirk\WPBones\Foundation\WordPressCustomPostTypeServiceProvider;
 
