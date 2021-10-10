@@ -1,4 +1,4 @@
-You can also add your *Custom Taxonomy Types* by editing the `/config/plugin.php` file:
+You can also add your _Custom Taxonomy Types_ by editing the `/config/plugin.php` file:
 
 ```php
  ...
@@ -11,7 +11,7 @@ You can also add your *Custom Taxonomy Types* by editing the `/config/plugin.php
   |
   */
 
-  'custom_taxonomies' => [ '\WPKirk\plugin\CustomTaxonomyTypes\MyCustomTaxonomy' ],
+  'custom_taxonomies' => [ '\WPKirk\CustomTaxonomyTypes\MyCustomTaxonomy' ],
 ...
 ```
 
@@ -20,7 +20,7 @@ The related class will be:
 ```php
 <?php
 
-namespace WPKirk\plugin\CustomTaxonomyTypes;
+namespace WPKirk\CustomTaxonomyTypes;
 
 use WPKirk\WPBones\Foundation\WordPressCustomTaxonomyTypeServiceProvider;
 

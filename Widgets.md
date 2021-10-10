@@ -21,7 +21,7 @@ WP Bones provides a new `Widget` class to manage a WordPress widget. Let's see a
 ```php
 <?php
 
-namespace WPKirk\plugin\Widgets;
+namespace WPKirk\Widgets;
 
 use WPKirk\WPBones\Support\Widget;
 
@@ -67,7 +67,7 @@ class MyWidget extends Widget
     'width'           => 400,
     'height'          => 350,
   ];
-  
+
   /**
    * Update the widget options.
    *
@@ -78,8 +78,8 @@ class MyWidget extends Widget
     $old_instance[ 'title' ] = ( $new_instance[ 'title' ] );
 
     return $old_instance;
-  }  
-  
+  }
+
   /**
    * Retrun a key pairs array with the default value for widget.
    *
@@ -90,8 +90,8 @@ class MyWidget extends Widget
     return [
       'title' => 'My Title',
     ];
-  }  
-  
+  }
+
   public function viewForm( $instance )
   {
     return WPKirk()->view( 'widgets.form' );
@@ -110,9 +110,9 @@ As you can see, this new `Widget` class supports the resource view like a view. 
 
 ```html
 <div>
-  <h1>Widget Backend</h1>
-  <h3><?php echo $plugin->Name ?></h3>
-  <?php echo WPKirk\Html::button( 'Click Me!' ) ?>
+	<h1>Widget Backend</h1>
+	<h3><?php echo $plugin->Name ?></h3>
+	<?php echo WPKirk\Html::button( 'Click Me!' ) ?>
 </div>
 ```
 
@@ -124,9 +124,9 @@ return WPKirk()->view( 'widgets.form' )->with( 'instance', $instance );
 
 ```html
 <div>
-  <h1>Widget Backend</h1>
-  <h2><?php var_dump( $instance ) ?></h2>
-  <h3><?php echo $plugin->Name ?></h3>
-  <?php echo WPKirk\Html::button( 'Click Me!' ) ?>
+	<h1>Widget Backend</h1>
+	<h2><?php var_dump( $instance ) ?></h2>
+	<h3><?php echo $plugin->Name ?></h3>
+	<?php echo WPKirk\Html::button( 'Click Me!' ) ?>
 </div>
 ```

@@ -10,19 +10,19 @@ A very powerful feature of WordPress are the shortcodes. You may add your own sh
   |
   */
 
-  'shortcodes' => [ '\WPKirk\plugin\Shortcodes\MyShortcodes' ],
+  'shortcodes' => [ '\WPKirk\Shortcodes\MyShortcodes' ],
 ```
 
-> 📌 
+> 📌
 >
-> **Note**: Of course, you can add one or more classes in the `shortcodes` array. 
+> **Note**: Of course, you can add one or more classes in the `shortcodes` array.
 
 Let's see a simple implementation of `MyShortcodes` class:
 
 ```php
 <?php
 
-namespace WPKirk\plugin\Shortcodes;
+namespace WPKirk\Shortcodes;
 
 use WPKirk\WPBones\Foundation\WordPressShortcodesServiceProvider;
 

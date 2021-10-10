@@ -21,7 +21,7 @@ In order to allow Ajax call, you have to edit the `/config/plugin.php` file. In 
 ...
 ```
 
-In the `\WPKirk\plugin\Ajax\MyAjax` class you will list your methods/actions for logged, not logged or trusted users:
+In the `\WPKirk\Ajax\MyAjax` class you will list your methods/actions for logged, not logged or trusted users:
 
 ```php
 class MyAjax extends WordPressAjaxServiceProvider {
@@ -137,19 +137,15 @@ wp_send_json_success( [ 'hello' => 'world' ] );
 In Javascript side, you'll find:
 
 ```javascript
-$.post(
-  ajaxurl, {},
-  function( response )
-  {
-    if( response.success ) {
-      // success property is set by WordPress wp_send_json_success
-    }
-    else {
-      // also data property is by WordPress wp_send_json_success
-      // but it contains your custom array/object
-      alert( response.data.hello );
-    }
-  } );
+$.post(ajaxurl, {}, function (response) {
+	if (response.success) {
+		// success property is set by WordPress wp_send_json_success
+	} else {
+		// also data property is by WordPress wp_send_json_success
+		// but it contains your custom array/object
+		alert(response.data.hello);
+	}
+});
 ```
 
 > 📌
