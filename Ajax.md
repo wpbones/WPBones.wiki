@@ -17,7 +17,7 @@ In order to allow Ajax call, you have to edit the `/config/plugin.php` file. In 
   |
   */
 
-  'ajax' => [ '\WPKirk\plugin\Ajax\MyAjax' ],
+  'ajax' => [ '\WPKirk\Ajax\MyAjax' ],
 ...
 ```
 
@@ -28,7 +28,7 @@ class MyAjax extends WordPressAjaxServiceProvider {
 
   /**
    * List of the ajax actions executed by both logged and not logged users.
-   * Here you will used a methods list.
+   * Here you will use a methods list.
    *
    * @var array
    */
@@ -37,8 +37,8 @@ class MyAjax extends WordPressAjaxServiceProvider {
   ];
 
   /**
-   * List of the ajax actions executed only by logged in users.
-   * Here you will used a methods list.
+   * List of the ajax actions executed only by logged-in users.
+   * Here you will use a methods list.
    *
    * @var array
    */
@@ -47,8 +47,8 @@ class MyAjax extends WordPressAjaxServiceProvider {
   ];
 
   /**
-   * List of the ajax actions executed only by not logged in user, usually from frontend.
-   * Here you will used a methods list.
+   * List of the ajax actions executed only by the not logged-in user, usually from the frontend.
+   * Here you will use a methods list.
    *
    * @var array
    */
@@ -74,7 +74,7 @@ class MyAjax extends WordPressAjaxServiceProvider {
 
   /**
    * List of the ajax actions executed by both logged and not logged users.
-   * Here you will used a methods list.
+   * Here you will use a methods list.
    *
    * @var array
    */
@@ -83,8 +83,8 @@ class MyAjax extends WordPressAjaxServiceProvider {
   ];
 
   /**
-   * List of the ajax actions executed only by logged in users.
-   * Here you will used a methods list.
+   * List of the ajax actions executed only by logged-in users.
+   * Here you will use a methods list.
    *
    * @var array
    */
@@ -93,8 +93,8 @@ class MyAjax extends WordPressAjaxServiceProvider {
   ];
 
   /**
-   * List of the ajax actions executed only by not logged in user, usually from frontend.
-   * Here you will used a methods list.
+   * List of the ajax actions executed only by the not logged-in users, usually from the frontend.
+   * Here you will use a methods list.
    *
    * @var array
    */
