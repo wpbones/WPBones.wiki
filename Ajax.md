@@ -66,7 +66,7 @@ The parent class `WordPressAjaxServiceProvider` will register on your behalf the
 ```php
 <?php
 
-namespace WPKirk\plugin\Ajax;
+namespace WPKirk\Ajax;
 
 use WPKirk\WPBones\Foundation\WordPressAjaxServiceProvider;
 
