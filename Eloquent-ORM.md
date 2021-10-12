@@ -71,8 +71,9 @@ class Product extends Model
         return $wpdb->prefix . preg_replace('/[[:<:]]' . $wpdb->prefix . '/', '', parent::getTable(), 1);
     }
 }
-
 ```
+
+Using the `php bones make:eloquent-model` Bones command, we can quickly create an Eloquent `Model`.
 
 ### Table names with WordPress prefix
 

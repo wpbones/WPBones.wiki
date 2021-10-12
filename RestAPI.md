@@ -215,6 +215,8 @@ class WPKirkV1Controller extends RestController
 }
 ```
 
+Using the `php bones make:api` Bones command, we can quickly create a `RestController`.
+
 Now, in the `route.php` file, you may use the `WPKirkV1Controller`.
 
 ```php

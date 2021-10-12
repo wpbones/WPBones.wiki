@@ -42,6 +42,8 @@ class Users extends Model
 }
 ```
 
+Using the `php bones make:model` Bones command, we can quickly create a `Model`.
+
 ## Primary Keys
 
 Model will also assume that each model's corresponding database table has a primary key column named `id`. If necessary, you may define a protected `$primaryKey` property on your model to specify a different column that serves as your model's primary key:

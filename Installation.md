@@ -57,7 +57,7 @@ You should see:
    \ / \ /  |         |   | | | |  | |-'  \
     o   o   o         o--o  o-o o  o o-o o-o
 
-Bones Version 1.0.0
+Bones Version 1.1.0
 
 Current plugin name and namespace:
  'WP Kirk', 'WPKirk'
@@ -78,6 +78,7 @@ migrate
  migrate:create          Create a new Migration
 make
  make:ajax               Create a new Ajax service provider class
+ make:api                Create a new API controller class
  make:controller         Create a new controller class
  make:console            Create a new Bones command
  make:cpt                Create a new Custom Post Type service provider class
@@ -86,6 +87,7 @@ make
  make:provider           Create a new service provider class
  make:widget             Create a new Widget service provider class
  make:model              Create a new database model class
+ make:eloquent-model     Create a new Eloquent database model class
 ```
 
 Awesome! You are ready to start to develop your first WP Bones plugin.
