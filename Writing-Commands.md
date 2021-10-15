@@ -70,9 +70,18 @@ public function __construct()
 {
     parent::__construct();
 
+    /**
+     * Fired when the deploy command is completed
+     *
+     * @param object $console Instance of WPBones Console
+     * @param string $path Destination path
+     */
     add_action('wpbones_console_deployed',
         function ($bones, $path) {
             $bones->deleteDirectory("{$path}/my-folder");
         }, 10, 2);
 }
 ```
+
+You will find more actions and filters in the `deploy.php` file in the root of your Bones plugin.
+That's anoter way to [customize the deploy process](bones-console#customize-deploy).

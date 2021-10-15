@@ -24,6 +24,38 @@ When your plugin is ready, you can use the `deploy` bones command in order to cr
 
 In the `mydeploy` folder you'll find only the needed files to run your plugin. For example, the `node_modules` folder will be deleted as well as the `resources/assets`.
 
+### Customize Deploy
+
+Of course, you may customize the deploy process by editing the `deploy.php` file. In this file you can add your own commands to run before and after the deploy. You will find also some actions and filters to customize the deploy process.
+
+For example, you can add any custom command to run before the deploy by using:
+
+```php
+/**
+* Fired when the deploy command is started
+*
+* @param object $console Instance of WPBones Console
+* @param string $path Destination path
+*/
+add_action('wpbones_console_deploy_start', function ($console, $path) {
+    // Do something
+}, 10, 2);
+```
+
+Or change the list of skipped files by using:
+
+```php
+/**
+* Filter the list of the folder to skip for the deploy version
+*
+* @param array $folders List of folders to skip
+* @return array List of folders to skip
+*/
+add_filter('wpbones_console_deploy_skip_folders', function ($folders) {
+    return $folders;
+});
+```
+
 ### Creators
 
 The Bones command console provides a set of commands to create some base classes. For example, you may create a Custom Post Type by using:
