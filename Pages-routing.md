@@ -62,8 +62,6 @@ class CustomPage extends Page
 
 You will be able to get the URL of the custom page by using `$plugin->getPageUrl` method. For example, to get the URL of the above custom page, please use:
 
-````php
+```php
 <?php $plugin->getPageUrl('custom_page'); ?>
-``` 
 ```
-````
