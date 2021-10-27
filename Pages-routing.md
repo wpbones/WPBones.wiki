@@ -36,8 +36,8 @@ $url = $plugin->getPageUrl( 'custom_page');
 
 ## Custom Admin Page folder
 
-You may also create a custom page by creating a file in the folder `pages/admin`.
-Let's say you want to create a custom page called `custom_page`. You have to create a file called `custom_page.php` in the `pages/admin` folder.
+You may also create a custom page by creating a file in the folder `pages`.
+Let's say you want to create a custom page called `custom_page`. You have to create a file called `custom_page.php` in the `pages` folder.
 
 ```php
 <?php
