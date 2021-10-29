@@ -61,6 +61,14 @@ The `resources` directory contains your views, raw assets (LESS, SASS, CoffeeScr
 
 The `vendor` directory contains (at this moment) the WP Bones Framework.
 
+### Additional directories
+
+You may use the following additional directories:
+
+The `api` directory contains your [REST API](restapi) endpoints.
+
+The `pages` directory contains your plugin's [custom pages](pages-routing#custom-admin-pages-folder).
+
 ### The root files
 
 Also, you'll find a set of files in the root of plugin:
