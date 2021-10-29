@@ -34,7 +34,7 @@ $url = $plugin->getPageUrl( 'custom_page');
 // http://domain.com/wp-admin/admin.php?page=custom_page
 ```
 
-## Custom Admin Page folder
+## Custom Admin Pages folder
 
 You may also create a custom page by creating a file in the folder `pages`.
 Let's say you want to create a custom page called `custom_page`. You have to create a file called `custom_page.php` in the `pages` folder.
