@@ -14,11 +14,14 @@ Below, an example of seeder class used in the [wpbones/geolocalizer](https://pac
 // remember that your namespace will be different
 use WPKirk\WPBones\Database\Seeder;
 
-// feel free to use any class name for your seeders
-class CountriesTableSeeder extends Seeder {
-
-  // the table name withouth the wordpress prefix
-  protected $tablename = 'countries';
+// you have to return an instance of WPKirk\WPBones\Database\Seeder
+return new class extends Seeder {
+  /**
+   * It will be converted to lowercase and with the WordPress prefix.
+   *
+   * @var string The table name.
+   */
+  protected $tablename = "countries";
 
   // the seeder run method is called automatically
   // here you can do everything you need to do
@@ -44,11 +47,14 @@ Currently, the seeder is executed when the plugin is activated. If you want to e
 // remember that your namespace will be different
 use WPKirk\WPBones\Database\Seeder;
 
-// feel free to use any class name for your seeders
-class CountriesTableSeeder extends Seeder {
-
-  // the table name withouth the wordpress prefix
-  protected $tablename = 'countries';
+// you have to return an instance of WPKirk\WPBones\Database\Seeder
+return new class extends Seeder {
+  /**
+   * It will be converted to lowercase and with the WordPress prefix.
+   *
+   * @var string The table name.
+   */
+  protected $tablename = "my_plugin_products";
 
   // Run the database seeds just once
   protected $runOnce = true;
@@ -65,6 +71,44 @@ class CountriesTableSeeder extends Seeder {
       "(id, zone, country, isocode, currency, symbol, symbol_html, code, tax, continent, status)
       VALUES
       	(1,'','Mauritania','MR','Mauritanian Ouguiya','','','MRO',0.00,'africa','publish')");
+  }
+}
+```
+
+## Use a Model
+
+You can use a model to seed your database.
+
+```php
+<?php
+
+// remember that your namespace will be different
+use WPKirk\WPBones\Database\Seeder;
+
+// you have to use your model
+use WPKirk\Models\MyPluginProducts;
+
+// you have to return an instance of WPKirk\WPBones\Database\Seeder
+return new class extends Seeder {
+  /**
+   * It will be converted to lowercase and with the WordPress prefix.
+   *
+   * @var string The table name.
+   */
+  protected $tablename = "my_plugin_products";
+
+  // the seeder run method is called automatically
+  // here you can do everything you need to do
+  public function run()
+  {
+    // insert by using the model class
+    MyPluginProducts::insert([
+        ['name' => 'iMac', 'price' => '100000'],
+        ['name' => 'iPhone', 'price' => '20000'],
+        ['name' => 'iPad', 'price' => '30000'],
+        ['name' => 'iPod', 'price' => '10000'],
+      ]
+    );
   }
 }
 ```

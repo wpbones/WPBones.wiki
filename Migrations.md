@@ -20,7 +20,7 @@ class MyTable extends Migration
 }
 ```
 
-For example, if you want a _Products_ table, please use:
+For example, if you want a _products_ table, please use:
 
 ```
 php bones migrate:create Products
@@ -31,12 +31,12 @@ Edit the migration file like this:
 ```php
 use WPKirk\WPBones\Database\Migrations\Migration;
 
-class Products extends Migration {
+return new class extends Migration {
 
   public function up()
   {
 
-    $this->create( "CREATE TABLE {$this->tablename} (
+    $this->create('products', "(
               log_id bigint(20) unsigned NOT NULL auto_increment,
               user_id bigint(20) unsigned NOT NULL default '0',
               activity varchar(20) NOT NULL default 'updated',
@@ -48,7 +48,7 @@ class Products extends Migration {
          ) {$this->charsetCollate};" );
 
   }
-}
+};
 ```
 
 Remember that the migrations files will be executed when a plugin is activated. You'll see in the database a table named `wp_products`.
