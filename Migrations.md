@@ -9,7 +9,7 @@ You'll see a new file in `/database/migrations/` folder, looking like to `/datab
 ```php
 use WPKirk\WPBones\Database\Migrations\Migration;
 
-class MyTable extends Migration
+return new class extends Migration
 {
 
   public function up()
